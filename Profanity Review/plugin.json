@@ -1,0 +1,12 @@
+{
+  "apiVersion": 1,
+  "name": "Profanity review (French, English, Greek)",
+  "description": "Finds swear words, insults, sexual or vulgar language, slurs and censored forms in French, English and Greek subtitles (word lists and matcher of the Lingopie Profanity Scanner V8.1), then lets you review every flagged line: mark it OK or Fixed or correct it in place, with progress bars, undo, 'mark file checked' and a history of the checks. Warns when the subtitle looks like another language. © 2026 Fabrice B. MOUVEAU, MIT License.",
+  "version": "2.0.0",
+  "author": "Fabrice B. MOUVEAU",
+  "menu": "Tools",
+  "shortcut": "Control+Alt+Shift+P",
+  "minSeVersion": "5.4.0",
+  "icon": "icon.png",
+  "executables": { "windows": "SeProfanityReview.exe", "macos": "SeProfanityReview.sh", "linux": "SeProfanityReview.sh" }
+}
